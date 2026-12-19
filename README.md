@@ -28,7 +28,7 @@ Landing page ini menggunakan konsep desain **Neo-Brutalism** dengan kontras ting
 
 ## Cara Menjalankan Secara Lokal
 
-1.  Pastikan [Bun](https://bun.sh) (v1.4.2 atau lebih baru) sudah terinstal.
+1.  Pastikan [Bun](https://bun.sh) (v1.5.0 atau lebih baru) sudah terinstal.
 2.  Install semua dependency:
     ```bash
     bun install
